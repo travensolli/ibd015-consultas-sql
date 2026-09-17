@@ -1,6 +1,6 @@
-//Liste todas as categorias que não tem nenhum produto cadastrado.
-//O resultado deve apresentar:
-//    • Nome da categoria
+--Liste todas as categorias que não tem nenhum produto cadastrado.
+--O resultado deve apresentar:
+--    • Nome da categoria
 
 SELECT c.nome AS nome_categoria FROM produto p
 RIGHT JOIN categoria c

@@ -26,6 +26,14 @@ Oito consultas em PostgreSQL sobre a base de um sistema de vendas, com setores, 
 
 Cada arquivo começa com o enunciado da questão em comentário. A contagem de linhas é a da execução sobre a base em [`database/dados.sql`](database/dados.sql).
 
+## A leitura adotada na questão 8
+
+O enunciado pede as vendas "cujo valor total seja maior que o dobro da média do valor de todas as vendas". A resposta soma os itens de cada venda (quantidade × preço unitário) em uma tabela derivada e compara esse total com o dobro da média dos itens, o que resulta em 15 vendas, uma por linha.
+
+O resultado esperado que acompanhava o enunciado faz a comparação item a item, e não pela venda inteira: lista 11 linhas, e uma mesma venda aparece mais de uma vez quando tem mais de um item acima do limite.
+
+O arquivo também guarda as duas consultas auxiliares usadas para chegar à resposta, o dobro da média e o total de cada venda. Por isso, executado por inteiro, ele devolve três resultados.
+
 ## Como executar
 
 Requisitos: Docker (ou um PostgreSQL local com o `psql`).

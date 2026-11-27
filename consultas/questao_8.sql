@@ -13,7 +13,7 @@
 SELECT 2 * avg(
         iv.quantidade * iv.preco_unitario
     )
-FROM item_venda iv
+FROM item_venda iv;
 
 -- valor total das vendas
 SELECT iv.venda_id, SUM(
@@ -21,7 +21,7 @@ SELECT iv.venda_id, SUM(
     ) AS valor_total
 FROM item_venda iv
 GROUP BY
-    iv.venda_id
+    iv.venda_id;
 
 SELECT v.nome as nome_vendedor, ve.id as venda_id, ve.data_venda, ivv.valor_total
 FROM venda ve
@@ -41,4 +41,4 @@ WHERE
                 iv.quantidade * iv.preco_unitario
             )
         FROM item_venda iv
-    )
+    );
